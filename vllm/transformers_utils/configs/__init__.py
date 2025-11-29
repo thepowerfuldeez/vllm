@@ -18,6 +18,7 @@ from vllm.transformers_utils.configs.eagle import EAGLEConfig
 from vllm.transformers_utils.configs.falcon import RWConfig
 from vllm.transformers_utils.configs.flex_olmo import FlexOlmoConfig
 from vllm.transformers_utils.configs.jais import JAISConfig
+from vllm.transformers_utils.configs.imu_1 import Imu1Config
 from vllm.transformers_utils.configs.kimi_linear import KimiLinearConfig
 from vllm.transformers_utils.configs.kimi_vl import KimiVLConfig
 from vllm.transformers_utils.configs.lfm2_moe import Lfm2MoeConfig
@@ -46,6 +47,7 @@ __all__ = [
     "EAGLEConfig",
     "FlexOlmoConfig",
     "RWConfig",
+    "Imu1Config",
     "JAISConfig",
     "Lfm2MoeConfig",
     "MedusaConfig",
